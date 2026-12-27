@@ -3,7 +3,7 @@
 Concept → playable. Roughly in order.
 
 - [x] Create GitHub repo, push scaffold — **public**, branch protection on `main` (required `build` check)
-- [x] Add `orbit-break` to `REPOS`/`ROOTS` in portal's `start-issue`/`start-task` scripts (slug `ob`, portal PR #23, merged). ~~Plus local copies vendored into this repo's `.claude/scripts/`~~ — **later removed** (portal PR #42): scripts are de-duplicated to the portal only; this repo references them by absolute path (`bash ~/Desktop/game/.claude/scripts/…`), like BH
+- [x] Add `orbit-break` to `REPOS`/`ROOTS` in portal's `start-issue`/`start-task` scripts (slug `ob`, portal PR #23, merged). ~~Plus local copies vendored into this repo's `.claude/scripts/`~~ — **later removed** (portal PR #42): scripts are de-duplicated to the portal only; this repo references them by absolute path (`bash ~/Desktop/projects/game/.claude/scripts/…`), like BH
 - [x] Issue labels, issue templates, CI workflow (`.github/workflows/docker.yml`), branch protection
 - [x] Blazor WASM project scaffold + Canvas render loop bring-up (reused BH's JS interop bridge pattern)
 - [x] Gravity-well physics (inverse-square pull + core bumper — feel-tuning still open, see [[Tech/Engine]])
