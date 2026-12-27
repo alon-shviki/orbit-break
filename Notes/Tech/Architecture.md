@@ -34,4 +34,4 @@ See `CLAUDE.md` → Commands. `OrbitBreak.Client/Dockerfile` produces the nginx-
 - `docker-compose.yml` wiring in the portal repo
 - Registration in the portal's `start-issue`/`start-task` scripts
 
-See the portal's `.claude/rules/adding-a-game.md` for the full checklist.
+See the portal's `.claude/skills/adding-a-game/SKILL.md` for the full checklist.
